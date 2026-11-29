@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy connection</title><meta name="robots" content="noindex">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f8fb;color:#1c283e;margin:0;padding:16px}
+.c{max-width:560px;margin:40px auto;background:#fff;border-radius:14px;padding:28px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+h1{font-size:22px;margin:0 0 12px}p{line-height:1.5}a.b{display:inline-block;background:#1f3a5f;color:#fff;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:600;margin-top:8px}
+code{word-break:break-all;background:#eef2f7;padding:2px 6px;border-radius:6px}</style></head>
+<body><div class="c" id="c"><h1>Etsy connection</h1><p>Loading…</p></div>
+<script>
+var q=new URLSearchParams(location.search),code=q.get("code"),err=q.get("error"),st=q.get("state"),c=document.getElementById("c");
+if(code){var m="mailto:hgmanagementusa@gmail.com?subject="+encodeURIComponent("ETSY CONNECT CODE "+st)+"&body="+encodeURIComponent(code);
+c.innerHTML='<h1>Almost done</h1><p>Etsy approved the connection. Click the button below, then press <b>Send</b> in the email that opens. That is the last step.</p><a class="b" href="'+m+'">Send to Claude</a><p style="margin-top:22px;font-size:13px;color:#5a6470">Code (only needed if the email does not open): <code>'+code+'</code></p>';}
+else if(err){c.innerHTML='<h1>Not connected</h1><p>Etsy returned: <code>'+err+'</code>. Nothing was changed.</p>';}
+else{c.innerHTML='<h1>Etsy connection</h1><p>This page is only used when connecting your Etsy shop.</p>';}
+</script></body></html>
