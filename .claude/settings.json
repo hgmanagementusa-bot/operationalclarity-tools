@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Gmail_a8a81646",
+      "mcp__Google_Sheets_e2bacf3e",
+      "mcp__Google_Calendar_8e669f41",
+      "mcp__Google_Drive_a7e7160f",
+      "mcp__claude-code-remote__get_trigger",
+      "mcp__claude-code-remote__list_triggers",
+      "mcp__claude-code-remote__update_trigger",
+      "mcp__claude-code-remote__get_session"
+    ],
+    "ask": [
+      "mcp__Gmail_a8a81646__trash_message",
+      "mcp__Gmail_a8a81646__trash_thread",
+      "mcp__Gmail_a8a81646__delete_label",
+      "mcp__Gmail_a8a81646__mark_thread_spam",
+      "mcp__Gmail_a8a81646__mark_message_spam",
+      "mcp__Google_Calendar_8e669f41__delete_event",
+      "mcp__Google_Drive_a7e7160f__trash_file",
+      "mcp__Google_Drive_a7e7160f__share_file"
+    ]
+  }
+}
