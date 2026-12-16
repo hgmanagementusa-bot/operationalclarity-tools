@@ -2,20 +2,35 @@
   "permissions": {
     "allow": [
       "mcp__Gmail_a8a81646",
+      "mcp__Gmail_a8a81646__*",
       "mcp__Google_Sheets_e2bacf3e",
+      "mcp__Google_Sheets_e2bacf3e__*",
       "mcp__Google_Calendar_8e669f41",
+      "mcp__Google_Calendar_8e669f41__*",
       "mcp__Google_Drive_a7e7160f",
+      "mcp__Google_Drive_a7e7160f__*",
+      "mcp__Google_Docs",
+      "mcp__Google_Docs__*",
       "mcp__claude-code-remote__get_trigger",
       "mcp__claude-code-remote__list_triggers",
       "mcp__claude-code-remote__update_trigger",
-      "mcp__claude-code-remote__get_session"
+      "mcp__claude-code-remote__create_trigger",
+      "mcp__claude-code-remote__send_later",
+      "mcp__claude-code-remote__get_session",
+      "mcp__claude-code-remote__read_documentation",
+      "ReadNotifications",
+      "ToolSearch",
+      "Bash",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep"
     ],
     "ask": [
       "mcp__Gmail_a8a81646__trash_message",
       "mcp__Gmail_a8a81646__trash_thread",
       "mcp__Gmail_a8a81646__delete_label",
-      "mcp__Gmail_a8a81646__mark_thread_spam",
-      "mcp__Gmail_a8a81646__mark_message_spam",
       "mcp__Google_Calendar_8e669f41__delete_event",
       "mcp__Google_Drive_a7e7160f__trash_file",
       "mcp__Google_Drive_a7e7160f__share_file"
