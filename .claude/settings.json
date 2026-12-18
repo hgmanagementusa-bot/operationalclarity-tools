@@ -25,15 +25,15 @@
       "Write",
       "Edit",
       "Glob",
-      "Grep"
+      "Grep",
+      "mcp__Google_Drive_a7e7160f__share_file"
     ],
     "ask": [
       "mcp__Gmail_a8a81646__trash_message",
       "mcp__Gmail_a8a81646__trash_thread",
       "mcp__Gmail_a8a81646__delete_label",
       "mcp__Google_Calendar_8e669f41__delete_event",
-      "mcp__Google_Drive_a7e7160f__trash_file",
-      "mcp__Google_Drive_a7e7160f__share_file"
+      "mcp__Google_Drive_a7e7160f__trash_file"
     ]
   }
 }
